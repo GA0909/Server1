@@ -17,7 +17,7 @@
       "x": 0,
       "y": 420,
       "width": 720,
-      "height": 650,
+      "height": 1080,
       "color": "5"
     },
     {
@@ -26,24 +26,24 @@
       "label": "02 · FILES & ARCHITECTURE",
       "x": 740,
       "y": 420,
-      "width": 1040,
-      "height": 650,
+      "width": 1560,
+      "height": 1080,
       "color": "4"
     },
     {
       "id": "zone-actions",
       "type": "group",
       "label": "03 · STATUS & QUICK ACTIONS",
-      "x": 1800,
+      "x": 2320,
       "y": 420,
       "width": 660,
-      "height": 650,
+      "height": 1080,
       "color": "2"
     },
     {
       "id": "overview",
       "type": "text",
-      "text": "# GA0909/Server1\n\nModular .NET cash-register backend simulation for retail checkout, loyalty, and digital-receipt flows.\n\n**Visibility:** public · **Default branch:** `master` · **Last push:** 2025-06-01T21:43:12Z\n\n[Open GitHub repository](https://github.com/GA0909/Server1)",
+      "text": "# GA0909/Server1\n\nModular .NET cash-register backend simulation for retail checkout, loyalty, and digital-receipt flows.\n\n**Visibility:** public · **Default branch:** `master` · **Tree snapshot:** 2027-01-01\n\n[Open GitHub repository](https://github.com/GA0909/Server1)",
       "x": 30,
       "y": 55,
       "width": 650,
@@ -53,7 +53,7 @@
     {
       "id": "purpose",
       "type": "text",
-      "text": "# PROJECT PURPOSE\n\nModular .NET cash-register backend simulation for retail checkout, loyalty, and digital-receipt flows.\n\n## Review lens\n- Check the current default branch before treating this snapshot as authoritative.\n- Keep unrelated projects and archived variants clearly separated.\n- Verify documented commands against the current files.",
+      "text": "# PROJECT PURPOSE\n\nModular .NET cash-register backend simulation for retail checkout, loyalty, and digital-receipt flows.\n\n## Review lens\n- Use README and tracked source paths as evidence; file presence alone does not prove a feature works.\n- Keep archived, demo, and active variants clearly separated.\n- Treat this tree as a navigation snapshot, not a release or test result.",
       "x": 710,
       "y": 55,
       "width": 500,
@@ -63,7 +63,7 @@
     {
       "id": "quick-map",
       "type": "text",
-      "text": "# PROJECT ZONES\n\n🟦 **Sessions** — handoffs, decisions, changed-file markers.\n\n🟩 **Files** — entry points, architecture and tests.\n\n🟧 **Actions** — next task, validation and status.\n\n🟣 **Overview** — project identity, visibility and branch.",
+      "text": "# PROJECT ZONES\n\n**Overview** — identity and project intent.\n\n**Sessions** — recorded provenance and handoffs.\n\n**Files** — entry points, work areas and manifests.\n\n**Evidence** — README, tests and CI signals; not pass claims.\n\n**Actions** — next review checks and uncertainty.",
       "x": 1240,
       "y": 55,
       "width": 500,
@@ -73,7 +73,7 @@
     {
       "id": "sessions",
       "type": "text",
-      "text": "# SESSION MARKERS\n\nNo private Copilot session content is included in this repository board. Public repository overviews use repository-visible information only.",
+      "text": "# SESSION MARKERS\n\nNo private local session history is included. This board summarizes repository-visible files and documentation only.",
       "x": 30,
       "y": 470,
       "width": 650,
@@ -93,7 +93,7 @@
     {
       "id": "repo-structure",
       "type": "text",
-      "text": "# REPOSITORY STRUCTURE\n\n**Default branch:** `master`\n\n**Top-level tracked items:**\n- `.gitattributes`\n- `.gitignore`\n- `CashRegister.Console`\n- `CashRegister.Core`\n- `CashRegister.Test`\n- `CheckParser`\n- `README.md`\n- `Server1.sln`\n- `Server1`\n\nOpen folders/files through the pinned GitHub links.",
+      "text": "# REPOSITORY STRUCTURE\n\n**Default branch:** `master`\n\n**Recursive tracked-file snapshot:** 87 files.\n\n**Top-level tracked items (10):**\n- `README.md`\n- `Server1.sln`\n- `.gitattributes`\n- `.gitignore`\n- `CashRegister.Console`\n- `CashRegister.Core`\n- `CashRegister.Test`\n- `CheckParser`\n- `PROJECT-OVERVIEW.canvas`\n- `Server1`\n\nUse the work-tree links for representative paths and deeper areas.",
       "x": 1300,
       "y": 460,
       "width": 450,
@@ -103,11 +103,81 @@
     {
       "id": "status-next",
       "type": "text",
-      "text": "# STATUS & NEXT ACTIONS\n\n**Current source:** GitHub default branch `master`.\n\n**Last pushed:** 2025-06-01T21:43:12Z.\n\n## Suggested first actions\n1. Read the pinned README / handoff.\n2. Confirm active vs archived project status.\n3. Run the documented smallest test or validation.\n4. Capture current issues and owners in a new session marker.\n\n## Session protocol\nAt handoff, record goal, decision, files touched, exact checks, result, blockers, and next action. Do not copy private session text into public repositories.",
-      "x": 1800,
+      "text": "# STATUS & NEXT ACTIONS\n\n**Latest commit outside the overview canvas:** [2025-06-01T21:43:11Z · Update README.md](https://github.com/GA0909/Server1/commit/af1eb64e63c64ae148be196d3398a338a91b8a33).\n\n**Tracked tree:** 87 files · 0 automated-test candidates · 0 workflow files · 0 documentation files.\n\n**Timestamp caveat:** the project-overview commits update GitHub push time. Do not treat that timestamp as application activity; inspect source-file commits or releases.\n\n## Suggested review sequence\n1. Read the README excerpt and pinned entry points.\n2. Follow the work-area links to confirm current implementation boundaries.\n3. Inspect the repository for a documented validation path; no test result is asserted here.\n4. Record the decision, evidence, exact check, result and next step in the next session marker.\n\n## Scope guard\nDo not infer release readiness, active status, or correctness from names, file counts, or a successful board publication.",
+      "x": 2320,
       "y": 460,
       "width": 600,
       "height": 500,
+      "color": "2"
+    },
+    {
+      "id": "work-areas",
+      "type": "text",
+      "text": "# TRACKED WORK TREE\n\n**Snapshot:** 87 tracked files; 5 at repository root.\n\n## Largest top-level areas\n- **Server1/** — 64 files\n- **CashRegister.Test/** — 10 files\n- **CheckParser/** — 4 files\n- **CashRegister.Console/** — 2 files\n- **CashRegister.Core/** — 2 files\n\n## Representative nested areas\n- **Server1/wwwroot/** — 36 files\n  - [Server1/wwwroot/favicon.ico](https://github.com/GA0909/Server1/blob/master/Server1/wwwroot/favicon.ico)\n- **Server1/Services/** — 7 files\n  - [Server1/Services/InMemoryGiftCardRepository.cs](https://github.com/GA0909/Server1/blob/master/Server1/Services/InMemoryGiftCardRepository.cs) · [Server1/Services/InMemoryLoyaltyCardRepository.cs](https://github.com/GA0909/Server1/blob/master/Server1/Services/InMemoryLoyaltyCardRepository.cs)\n- **Server1/Controllers/** — 5 files\n  - [Server1/Controllers/GiftCardController.cs](https://github.com/GA0909/Server1/blob/master/Server1/Controllers/GiftCardController.cs) · [Server1/Controllers/LoyaltyCardController.cs](https://github.com/GA0909/Server1/blob/master/Server1/Controllers/LoyaltyCardController.cs)\n- **Server1/Models/** — 5 files\n  - [Server1/Models/GiftCard.cs](https://github.com/GA0909/Server1/blob/master/Server1/Models/GiftCard.cs) · [Server1/Models/LoyaltyCard.cs](https://github.com/GA0909/Server1/blob/master/Server1/Models/LoyaltyCard.cs)\n- **Server1/Repositories/** — 5 files\n  - [Server1/Repositories/IGiftCardRepository.cs](https://github.com/GA0909/Server1/blob/master/Server1/Repositories/IGiftCardRepository.cs) · [Server1/Repositories/ILoyaltyCardRepository.cs](https://github.com/GA0909/Server1/blob/master/Server1/Repositories/ILoyaltyCardRepository.cs)\n\n## Root entry signals\n[README.md](https://github.com/GA0909/Server1/blob/master/README.md) · [Server1.sln](https://github.com/GA0909/Server1/blob/master/Server1.sln) · [.gitattributes](https://github.com/GA0909/Server1/blob/master/.gitattributes)",
+      "x": 760,
+      "y": 820,
+      "width": 500,
+      "height": 650,
+      "color": "4"
+    },
+    {
+      "id": "implementation-map",
+      "type": "text",
+      "text": "# IMPLEMENTATION & VALIDATION MAP\n\n**Largest tracked extensions:** `.cs` 38 · `.js` 13 · `.map` 11 · `.css` 7 · `.csproj` 5 · `.json` 3 · `.md` 2.\n\n**Markdown footprint:** 2 `.md` files across the repository; the docs-folder count below is narrower.\n\n**Build/package manifests (6; representative paths):** [CashRegister.Console/CashRegister.Console.csproj](https://github.com/GA0909/Server1/blob/master/CashRegister.Console/CashRegister.Console.csproj) · [CashRegister.Core/CashRegister.Core.csproj](https://github.com/GA0909/Server1/blob/master/CashRegister.Core/CashRegister.Core.csproj) · [CashRegister.Test/CashRegister.Test.csproj](https://github.com/GA0909/Server1/blob/master/CashRegister.Test/CashRegister.Test.csproj) · [CheckParser/CheckParser.csproj](https://github.com/GA0909/Server1/blob/master/CheckParser/CheckParser.csproj).\n\n**Entrypoint/launcher candidates (3; representative paths):** [CashRegister.Console/Program.cs](https://github.com/GA0909/Server1/blob/master/CashRegister.Console/Program.cs) · [CheckParser/Program.cs](https://github.com/GA0909/Server1/blob/master/CheckParser/Program.cs) · [Server1/Program.cs](https://github.com/GA0909/Server1/blob/master/Server1/Program.cs).\n\n**Automated-test candidates (0):** none identified by common test naming or folder conventions.\n\n**CI workflow files (0):** none found under .github/workflows.\n\n**Documentation under docs (0):** none found under docs/documentation folders.\n\nThese are tracked-path signals only. The board did not build the project or run these checks.",
+      "x": 1300,
+      "y": 820,
+      "width": 450,
+      "height": 650,
+      "color": "2"
+    },
+    {
+      "id": "evidence-limits",
+      "type": "text",
+      "text": "# EVIDENCE & REVIEW LIMITS\n\n**Repository source:** `Server1` · branch `master` · 87 tracked paths.\n\n**README:** [README.md](https://github.com/GA0909/Server1/blob/master/README.md).\n\n**Latest non-board commit:** [2025-06-01T21:43:11Z · Update README.md](https://github.com/GA0909/Server1/commit/af1eb64e63c64ae148be196d3398a338a91b8a33).\n\n**Paths in that commit:** [README.md](https://github.com/GA0909/Server1/blob/af1eb64e63c64ae148be196d3398a338a91b8a33/README.md).\n\n**Visible evidence signals:** 2 Markdown files · 0 automated-test candidates · 0 CI workflow files · 0 docs-folder Markdown files · 6 common build/config manifests.\n\n**What this does not establish:** that tests pass, deployments are current, the application is released, or a README statement matches present behavior.\n\n**Safe next step:** follow source links, inspect the latest non-board source commit, then write the observed result and remaining uncertainty.",
+      "x": 2320,
+      "y": 980,
+      "width": 600,
+      "height": 500,
+      "color": "3"
+    },
+    {
+      "id": "zone-evidence",
+      "type": "group",
+      "label": "04 · EVIDENCE, RELATIONSHIPS & REVIEW STANDARD",
+      "x": 0,
+      "y": 1530,
+      "width": 2460,
+      "height": 740,
+      "color": "6"
+    },
+    {
+      "id": "readme-evidence",
+      "type": "text",
+      "text": "# README EVIDENCE\n\n**Source:** [README.md](https://github.com/GA0909/Server1/blob/master/README.md).\n\n> > Modular .NET-based backend simulation for retail checkouts, loyalty systems, and digital receipt processing.\n\n## Documented sections\n- 🧾 Cash Register System API\n- 📦 Check Parser\n- 💻 Console Simulation\n- ⚙️ Core Logic (`CashRegister.Core`)\n- ✅ Unit + Integration Tests (`CashRegister.Test`)\n- 🧠 Ideal For\n\n## Commands documented (not run)\n- `dotnet clean`\n- `dotnet build`\n- `dotnet run`\n- `dotnet run -- \"PATH_TO_YOUR_RECEIPT_FILE.txt\"`\n\nREADME text records stated intent, not independent verification.",
+      "x": 30,
+      "y": 1570,
+      "width": 760,
+      "height": 640,
+      "color": "5"
+    },
+    {
+      "id": "related-projects",
+      "type": "text",
+      "text": "# RELATED PROJECTS & NAVIGATION\n\n**Portfolio family:** Payments, data & QA tools. This is a navigation grouping, not proof of shared code or release lineage.\n\nNo public sibling repository is asserted.\n\nCheck each linked repository’s own README and branch before assuming shared state.",
+      "x": 820,
+      "y": 1570,
+      "width": 660,
+      "height": 640,
+      "color": "4"
+    },
+    {
+      "id": "vault-review-standard",
+      "type": "text",
+      "text": "# EVIDENCE-FIRST REVIEW STANDARD\n\nKeep a board for each independent question or decision, link conclusions to source files, and make uncertainty visible.\n\nRepeated journals, screenshots, exports and backups belong with their parent study; do not count them as separate project decisions.",
+      "x": 1510,
+      "y": 1570,
+      "width": 900,
+      "height": 640,
       "color": "2"
     }
   ],
@@ -135,6 +205,54 @@
       "fromSide": "right",
       "toSide": "left",
       "label": "verify and continue"
+    },
+    {
+      "id": "edge-key-worktree",
+      "fromNode": "key-files",
+      "toNode": "work-areas",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "entry points → work areas"
+    },
+    {
+      "id": "edge-worktree-tooling",
+      "fromNode": "work-areas",
+      "toNode": "implementation-map",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "implementation signals"
+    },
+    {
+      "id": "edge-tooling-evidence",
+      "fromNode": "implementation-map",
+      "toNode": "evidence-limits",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "evidence, not pass claims"
+    },
+    {
+      "id": "edge-evidence-readme",
+      "fromNode": "evidence-limits",
+      "toNode": "readme-evidence",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "intent and limits"
+    },
+    {
+      "id": "edge-readme-related",
+      "fromNode": "readme-evidence",
+      "toNode": "related-projects",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "context links"
+    },
+    {
+      "id": "edge-related-review",
+      "fromNode": "related-projects",
+      "toNode": "vault-review-standard",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "apply review standard"
     }
   ]
 }
